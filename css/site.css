@@ -87,7 +87,7 @@ a:hover { text-decoration-thickness: 3px; }
   border-radius: 2px;
 }
 
-:target { scroll-margin-top: 6rem; }
+:target { scroll-margin-top: 8rem; }   /* clears the sticky header */
 
 .lead { font-size: clamp(1.125rem, 2.2vw, 1.3125rem); line-height: 1.5; max-width: 34em; }
 .measure { max-width: 38em; }
@@ -148,7 +148,8 @@ a:hover { text-decoration-thickness: 3px; }
 
 /* Logo (image files in images/logo/). The height sets the size; the width follows. */
 .wordmark { display: inline-flex; flex: none; }
-.wordmark img { width: auto; height: 4rem; }
+.wordmark img { width: auto; height: 6rem; }
+@media (max-width: 599px) { .site-header .wordmark img { height: 4.75rem; } }   /* phones: keeps logo, button and Menu on one row */
 .wordmark--large img { height: 8rem; }        /* footer */
 
 /* Buttons */
@@ -196,14 +197,14 @@ a:hover { text-decoration-thickness: 3px; }
   display: flex; flex-wrap: wrap; align-items: center;
   gap: 0 0.75rem;
   min-height: 4.25rem;
+  padding-block: 0.125rem;
 }
 .site-header .wordmark { margin-right: auto; order: 1; }
 .header-book { order: 2; }
 .nav-toggle  { order: 3; }
 .site-nav    { order: 4; flex-basis: 100%; }
 
-.header-book__long { display: none; }
-@media (min-width: 480px) { .header-book__long { display: inline; } }
+.header-book { white-space: nowrap; }
 
 .nav-toggle {
   display: none;
@@ -297,6 +298,8 @@ a:hover { text-decoration-thickness: 3px; }
 }
 .card-grid--three { grid-template-columns: 1fr; }      /* three cards: stacked, then one row */
 @media (min-width: 860px) { .card-grid--three { grid-template-columns: repeat(3, 1fr); } }
+.card-grid--two { grid-template-columns: 1fr; }        /* two cards: stacked, then side by side */
+@media (min-width: 760px) { .card-grid--two { grid-template-columns: repeat(2, 1fr); } }
 .card {
   position: relative;
   display: flex; flex-direction: column; gap: 0.9rem;
@@ -316,6 +319,23 @@ a:hover { text-decoration-thickness: 3px; }
   transform: rotate(-2deg);
 }
 .card__link { margin-top: auto; padding-top: 0.25rem; font-weight: 700; }
+
+/* Core course: the big featured card (home page and For schools) */
+.card.card--core {
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  box-shadow: 8px 8px 0 var(--ink);
+  margin: 0 8px 8px 0;
+}
+.card.card--core h3 { font-size: clamp(2rem, 4.4vw, 3rem); }
+.core__grid { display: grid; gap: 1.75rem; }
+@media (min-width: 860px) { .core__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; } }
+.card--core .ticks { gap: 0.75rem; }
+
+/* "Other options" under the core course */
+.other-options { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.other-options__head { display: grid; gap: 0.75rem; max-width: 46rem; }
+.other-options__head h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.other-options .programme h3 { font-size: clamp(1.5rem, 2.6vw, 1.75rem); }   /* For schools: smaller than the core course */
 
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .chips li {
@@ -553,8 +573,6 @@ a:hover { text-decoration-thickness: 3px; }
 .coach__uni { font-weight: 700; }
 
 /* For schools */
-.programme-grid { display: grid; gap: 2rem; }      /* three programmes: stacked, then one row */
-@media (min-width: 1160px) { .programme-grid { grid-template-columns: repeat(3, 1fr); } }
 .programme { padding: clamp(1.5rem, 3.5vw, 2.25rem); gap: 1.1rem; }
 .programme h3 { font-size: clamp(1.75rem, 3.6vw, 2.25rem); }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 1.25rem; margin: 0; }
