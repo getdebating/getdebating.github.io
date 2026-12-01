@@ -330,6 +330,19 @@ a:hover { text-decoration-thickness: 3px; }
 .core__grid { display: grid; gap: 1.75rem; }
 @media (min-width: 860px) { .core__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; } }
 .card--core .ticks { gap: 0.75rem; }
+.core__head { display: grid; gap: 0.75rem; margin-bottom: 0.5rem; }
+.core__block { display: grid; gap: 0.75rem; }
+@media (min-width: 860px) {
+  .core__grid--bootcamp { grid-template-areas: "we-do students" "you-do students"; row-gap: 1.75rem; }
+  .core__block--we-do { grid-area: we-do; }
+  .core__block--students { grid-area: students; }
+  .core__block--you-do { grid-area: you-do; }
+}
+.core__block--you-do .actions { margin-top: 0.5rem; }
+.card--core h4 {
+  margin: 0;
+  font-size: 0.875rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+}
 
 /* "Other options" under the core course */
 .other-options { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
