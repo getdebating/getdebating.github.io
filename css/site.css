@@ -7,6 +7,7 @@
    4. PARTS      logo, buttons, header, footer, cards,
                  photo placeholders, quotes, forms
    5. HOME PAGE  hero and home-only sections
+   6b. REDESIGN  navy header, new home page parts (Dec 2026)
    ========================================================== */
 
 
@@ -744,6 +745,107 @@ legend { padding: 0; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.9375r
 .post-body ul { list-style: disc; padding-left: 1.25rem; }
 .post-body li + li { margin-top: 0.35rem; }
 .post__back { margin-top: 2.5rem; font-weight: 700; }
+
+
+/* ---------- 6b. DECEMBER 2026 REDESIGN ------------------ */
+/* Navy header on every page, and the new home page parts.
+   These rules come after the older ones above, so they win. */
+
+:root {
+  --coral-deep: #C2391F;   /* darker coral for small text on cream (easier to read) */
+}
+
+/* Header: navy bar, cream text, flat button */
+.site-header {
+  background: var(--ink);
+  color: var(--cream);
+  border-bottom: 1px solid color-mix(in srgb, var(--cream) 18%, transparent);
+  --focus: var(--yellow);
+}
+.site-header .wordmark img { height: 5.375rem; }
+@media (max-width: 599px) { .site-header .wordmark img { height: 4.25rem; } }
+.site-header .nav-toggle { color: var(--cream); border-color: var(--cream); }
+.site-header .site-nav ul { border-top-color: color-mix(in srgb, var(--cream) 20%, transparent); }
+.site-header .site-nav a:not(.btn) { border-bottom-color: color-mix(in srgb, var(--cream) 20%, transparent); }
+.site-header .btn,
+.site-header .btn:hover,
+.site-header .btn:active { box-shadow: none; transform: none; }
+.site-header .btn:hover { background: color-mix(in srgb, var(--coral) 85%, var(--cream)); }
+@media (min-width: 1160px) {
+  .site-header .site-nav ul { justify-content: flex-end; gap: 0 1.6rem; }
+}
+
+/* Home hero: navy band with the headline and the bootcamp card */
+.hero-band { background: var(--ink); color: var(--cream); --focus: var(--yellow); }
+.hero--navy { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(5rem, 9vw, 7rem); }
+.hero__layout { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); align-items: center; }
+@media (min-width: 960px) { .hero__layout { grid-template-columns: 3fr 2fr; } }
+.hero--navy .stack { gap: 1.75rem; }
+.hero--navy .motion-tag { margin-bottom: 0; border: 0; font-size: 1rem; color: var(--ink); }
+.hero--navy h1 { font-size: clamp(2.75rem, 6.6vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
+.hero-band .hl { color: var(--ink); border: 0; padding: 0 0.14em 0.08em; }
+.hero--navy .lead { max-width: 30em; opacity: 0.9; }
+
+.glance {
+  display: grid; gap: 1.1rem;
+  margin: 0 8px 8px 0;
+  padding: clamp(1.5rem, 3vw, 2rem);
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 6px;
+  box-shadow: 8px 8px 0 var(--yellow);
+  --focus: var(--ink);
+}
+.glance__title {
+  font-size: 0.875rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+  color: var(--coral-deep);
+}
+.glance dl { margin: 0; }
+.glance dl > div {
+  display: flex; justify-content: space-between; gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.glance dl > div:last-child { border-bottom: 0; }
+.glance dt { font-weight: 700; white-space: nowrap; }
+.glance dd { margin: 0; text-align: right; }
+.glance .btn { width: 100%; font-size: 1.125rem; }
+.glance .btn,
+.glance .btn:hover,
+.glance .btn:active { box-shadow: none; transform: none; }
+.glance .btn:hover { background: color-mix(in srgb, var(--coral) 85%, var(--cream)); }
+
+/* Wide photo that overlaps the bottom of the navy hero */
+.hero-photo { position: relative; margin-top: calc(-1 * clamp(2rem, 6vw, 3.5rem)); }
+.photo--wide { aspect-ratio: 16 / 6; }
+@media (max-width: 699px) { .photo--wide { aspect-ratio: 4 / 3; } }
+
+/* Our courses: core course keeps its shadow, the others are flat */
+.card--flat { box-shadow: none; }
+.courses-grid .card { padding-top: 2.25rem; }
+.courses-grid .card h3 { font-size: clamp(1.5rem, 2.6vw, 1.75rem); }
+.courses-note { margin-top: clamp(1.75rem, 4vw, 2.5rem); max-width: 46em; }
+
+/* Teacher review with a yellow bar down the left */
+.section--ruled { border-top: 1px solid var(--line); }
+.quote--bar { margin: 0; max-width: 54rem; padding-left: 2rem; border-left: 6px solid var(--yellow); }
+.quote--bar blockquote { margin: 0; }
+.quote--bar blockquote p {
+  font-family: var(--font-display); font-weight: 600;
+  font-size: clamp(1.5rem, 3.2vw, 2.125rem); line-height: 1.25;
+}
+.quote--bar figcaption { margin-top: 1rem; font-weight: 700; }
+.review-link { padding-left: calc(2rem + 6px); }
+
+/* Sponsor logos in one row */
+.sponsor-row { border-block: 1px solid var(--line); }
+.sponsor-row .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2.5rem; padding-block: 2.5rem; }
+.sponsor-row .logo-strip { flex: 1 1 36rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .sponsor-row .logo-strip { grid-template-columns: repeat(4, 1fr); } }
+.sponsor-row .logo-slot { aspect-ratio: auto; min-height: 3.5rem; }
+
+/* Footer logo a little smaller, to match the header */
+.site-footer .wordmark--large img { height: 6.875rem; }
 
 
 /* ---------- 7. PRINT ------------------------------------ */
