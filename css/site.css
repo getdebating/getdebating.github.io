@@ -778,18 +778,20 @@ legend { padding: 0; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.9375r
 /* Home hero: navy band with the headline and the bootcamp card */
 .hero-band { background: var(--ink); color: var(--cream); --focus: var(--yellow); }
 .hero--navy { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(5rem, 9vw, 7rem); }
-.hero__layout { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); align-items: center; }
-@media (min-width: 960px) { .hero__layout { grid-template-columns: 3fr 2fr; } }
-.hero--navy .stack { gap: 1.75rem; }
+.hero__layout { display: grid; gap: clamp(1.5rem, 4vw, 4.5rem); align-items: center; }
+/* Headline and bootcamp card side by side from 640px wide (about half a laptop screen) */
+@media (min-width: 640px) { .hero__layout { grid-template-columns: minmax(0, 1fr) clamp(15rem, 32vw, 26rem); } }
+.hero--navy .stack { gap: 1.75rem; container-type: inline-size; }
 .hero--navy .motion-tag { margin-bottom: 0; border: 0; font-size: 1rem; color: var(--ink); }
-.hero--navy h1 { font-size: clamp(2.75rem, 6.6vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
+/* The headline grows and shrinks with its column, so it always sits on two lines */
+.hero--navy h1 { font-size: clamp(1.75rem, 10cqi, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
 .hero-band .hl { color: var(--ink); border: 0; padding: 0 0.14em 0.08em; }
 .hero--navy .lead { max-width: 30em; opacity: 0.9; }
 
 .glance {
   display: grid; gap: 1.1rem;
   margin: 0 8px 8px 0;
-  padding: clamp(1.5rem, 3vw, 2rem);
+  padding: clamp(1.25rem, 2.6vw, 2rem);
   background: var(--cream);
   color: var(--ink);
   border-radius: 6px;
@@ -807,6 +809,12 @@ legend { padding: 0; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.9375r
   border-bottom: 1px solid var(--line);
 }
 .glance dl > div:last-child { border-bottom: 0; }
+/* When the card is narrow, each answer sits under its label */
+.glance { container-type: inline-size; }
+@container (max-width: 250px) {
+  .glance dl > div { flex-direction: column; gap: 0.1rem; padding: 0.6rem 0; }
+  .glance dl dd { text-align: left; }
+}
 .glance dt { font-weight: 700; white-space: nowrap; }
 .glance dd { margin: 0; text-align: right; }
 .glance .btn { width: 100%; font-size: 1.125rem; }
