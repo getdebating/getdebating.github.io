@@ -34,20 +34,19 @@
 <header class="site-header">
   <div class="wrap site-header__bar">
     <a class="wordmark" href="index.html">
-      <img src="images/logo/get-debating-logo.svg" alt="Get Debating" width="88" height="64">
+      <img src="images/logo/get-debating-logo-on-navy.svg" alt="Get Debating" width="88" height="64">
     </a>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
 
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="about.html">Who we are</a></li>
-        <li><a href="schools.html">For schools</a></li>
+        <li><a href="about.html">Who are we</a></li>
+        <li><a href="schools.html">Our courses</a></li>
+        <li><a href="safeguarding.html">Safeguarding</a></li>
         <li><a href="sponsor.html">Sponsor us</a></li>
-        <li><a href="reviews.html">Schools &amp; reviews</a></li>
         <li><a href="next-steps.html">Next steps</a></li>
         <li><a href="blog/index.html">Blog</a></li>
-        <li><a href="safeguarding.html">Safeguarding</a></li>
       </ul>
     </nav>
 
@@ -57,49 +56,55 @@
 
 
 <main id="main">
-  <!-- ===== HERO ===== -->
-  <section class="hero">
-    <div class="wrap">
+  <!-- ===== HERO (navy) ===== -->
+  <div class="hero-band">
+    <section class="hero hero--navy">
+      <div class="wrap hero__layout">
 
-      <!-- EDIT: the one-sentence pitch. The yellow block goes around whatever is inside class="hl". -->
-      <h1>
-        <span class="motion-tag">This house believes</span>
-        Every student in your school could learn <span class="hl">to debate.</span>
-      </h1>
-
-      <div class="hero__grid">
         <div class="stack">
-          <!-- EDIT: intro paragraph -->
-          <p class="lead">Get Debating could send our debating teachers to your school to teach your students how to build an argument, think on their feet and speak with confidence.</p>
-
-          <div class="actions">
-            <a class="btn" href="schools.html#consultation">Get in touch</a>
-          </div>
+          <!-- EDIT: the sticker, the headline and the intro line. The slanted yellow block goes around whatever is inside class="hl". -->
+          <p class="motion-tag">This house believes</p>
+          <h1>Every student should learn <span class="hl">to debate.</span></h1>
+          <p class="lead">We send our experienced debating coaches into your school to teach your students how to build an argument, think on their feet and speak with confidence.</p>
         </div>
 
-        <!-- PHOTO: hero. To use a real photo, delete the <div class="photo-slot">…</div> block
-             and un-comment the <img> line below it. -->
-        <div class="photo photo--hero">
-          <div class="photo-slot" role="img" aria-label="Photo placeholder: students mid-debate in a classroom, one student speaking at the front. Landscape, 1600 by 900.">
-            <span class="photo-slot__kicker">Photo placeholder</span>
-            <span class="photo-slot__what">Students mid-debate in a classroom, one student speaking at the front</span>
-            <span class="photo-slot__size">Landscape, 1600 × 900</span>
-          </div>
-          <!-- <img src="images/home-hero.jpg" alt="Students mid-debate in a classroom, one student speaking at the front" width="1600" height="900"> -->
-        </div>
+        <!-- EDIT: the bootcamp card. Each <div> is one row: the label in <dt>, the answer in <dd>. -->
+        <aside class="glance" aria-label="The one-day bootcamp at a glance">
+          <p class="glance__title">The one-day bootcamp</p>
+          <dl>
+            <div><dt>For</dt><dd>Transition Year students</dd></div>
+            <div><dt>Length</dt><dd>One normal school day</dd></div>
+            <div><dt>Taught by</dt><dd>Two Garda-vetted debaters</dd></div>
+            <div><dt>Cost to your school</dt><dd><strong>Free</strong></dd></div>
+          </dl>
+          <a class="btn" href="schools.html?programme=one-day#consultation">Get in touch</a>
+        </aside>
+
       </div>
+    </section>
+  </div>
 
+  <!-- PHOTO: wide photo under the hero. To use a real photo, delete the <div class="photo-slot">…</div> block
+       and un-comment the <img> line below it. -->
+  <div class="wrap hero-photo">
+    <div class="photo photo--wide">
+      <div class="photo-slot" role="img" aria-label="Photo placeholder: a student speaking at the front of a classroom. Landscape, 1600 by 600.">
+        <span class="photo-slot__kicker">Photo placeholder</span>
+        <span class="photo-slot__what">A student speaking at the front of a classroom</span>
+        <span class="photo-slot__size">Landscape, 1600 × 600</span>
+      </div>
+      <!-- <img src="images/home-hero.jpg" alt="A student speaking at the front of a classroom" width="1600" height="600"> -->
     </div>
-  </section>
+  </div>
 
 
   <!-- ===== WHY DEBATING MATTERS ===== -->
-  <section class="section on-white" id="why">
+  <section class="section" id="why">
     <div class="wrap">
       <div class="why__grid">
         <h2>Why debating matters</h2>
         <!-- EDIT: short paragraph -->
-        <p class="lead">Debating is practice for real life. Students learn to back up what they think, to listen to the other side, and to even convince someone to change their mind without raising their voice. That confidence carries into the classroom, into interviews and well beyond school.</p>
+        <p class="lead">Debating is practice for real life. Students learn to back up what they think, to listen to the other side, and to change someone's mind without raising their voice. That confidence carries into the classroom, into interviews and well beyond school.</p>
       </div>
 
       <!-- EDIT: three short lines -->
@@ -113,7 +118,7 @@
 
 
   <!-- ===== HOW IT WORKS ===== -->
-  <section class="section" id="how-it-works">
+  <section class="section on-white" id="how-it-works">
     <div class="wrap">
       <div class="section-head">
         <h2>How it works</h2>
@@ -138,104 +143,75 @@
   </section>
 
 
-  <!-- ===== PROGRAMMES ===== -->
-  <section class="section on-white" id="programmes">
+  <!-- ===== OUR COURSES ===== -->
+  <section class="section" id="programmes">
     <div class="wrap">
       <div class="section-head section-head--row">
-        <h2>Programmes</h2>
-        <a class="text-link" href="schools.html">See all programmes in full</a>
+        <h2>Our courses</h2>
+        <a class="text-link" href="schools.html">See all courses in full</a>
       </div>
 
-      <!-- EDIT: the core course (the big yellow card). The full list of features is on schools.html. -->
-      <article class="card card--featured card--core">
-        <p class="card__flag">Our core course</p>
-        <div class="core__head">
-          <h3>One day to get your students debating.</h3>
-          <p class="lead">A free debating bootcamp for Transition Year students, run in your school over one normal school day.</p>
-        </div>
-        <div class="core__grid core__grid--bootcamp">
-          <div class="core__block core__block--we-do">
-            <h4>What we do</h4>
-            <ul class="ticks">
-              <li>Two of our university trained, experienced debating teachers spend the whole school day teaching your students how to debate.</li>
-              <li>We plan the curriculum, run every drill and teach every lesson. You provide the room.</li>
-              <li>Give it for free to schools for any debating level to suit your needs, funded by our sponsors and supporters.</li>
-            </ul>
-          </div>
-          <div class="core__block core__block--students">
-            <h4>What your students get</h4>
-            <ul class="ticks">
-              <li>To learn to prepare under pressure, build arguments, write speeches and respond to others.</li>
-              <li>Improved confidence, critical thinking and clarity.</li>
-              <li>The knowledge to win debating competitions.</li>
-              <li>Developed presentation and public speaking skills, practice thinking and producing under time pressure for exams or job interviews, and the tools to advocate for themselves and their beliefs on any stage.</li>
-            </ul>
-          </div>
-          <div class="core__block core__block--you-do">
-            <h4>What you do</h4>
-            <p>Get in touch, book a course, and follow our next steps to get debating in your school.</p>
-            <div class="actions">
-              <a class="btn" href="schools.html?programme=one-day#consultation">Get in touch</a>
-            </div>
-          </div>
-        </div>
-      </article>
+      <div class="card-grid card-grid--three courses-grid">
 
-      <!-- ===== OTHER OPTIONS ===== -->
-      <div class="other-options">
-        <div class="other-options__head">
-          <h3>Other options</h3>
-          <!-- EDIT: intro to the other options -->
-          <p>Want something different? Every course can be shaped around your students. Length, number of sessions, year group, experience level, competition preparation and dates are all up to you. Tell us what you need and we'll build it with you.</p>
-        </div>
+        <!-- EDIT: the core course (yellow card). The full details are on schools.html. -->
+        <article class="card card--featured">
+          <p class="card__flag">Our core course</p>
+          <h3>One-day bootcamp</h3>
+          <p>A free debating bootcamp for Transition Year students, run in your school over one normal school day.</p>
+          <ul class="chips">
+            <li>1 school day</li>
+            <li>Transition Year</li>
+            <li>2 coaches</li>
+            <li>Free</li>
+          </ul>
+          <a class="card__link" href="schools.html#bootcamp">Full bootcamp details</a>
+        </article>
 
-        <div class="card-grid card-grid--two">
+        <!-- EDIT: workshop series card -->
+        <article class="card card--flat">
+          <h3>Workshop series</h3>
+          <p>Six weekly classes that end in a showcase debate for parents. Works for any year group.</p>
+          <ul class="chips">
+            <li>6 weeks</li>
+            <li>90-minute classes</li>
+            <li>Up to 24 students</li>
+            <li>2 coaches</li>
+          </ul>
+          <a class="card__link" href="schools.html#workshop-series">About the workshop series</a>
+        </article>
 
-          <!-- EDIT: workshop series card. Text kept from the old version; to be rewritten. -->
-          <article class="card">
-            <h3>Workshop series</h3>
-            <p>Six weekly classes that end in a showcase debate for parents. Works for any year group.</p>
-            <ul class="chips">
-              <li>6 weeks</li>
-              <li>90-minute classes</li>
-              <li>Up to 24 students</li>
-              <li>2 coaches</li>
-            </ul>
-            <a class="card__link" href="schools.html#workshop-series">About the workshop series</a>
-          </article>
+        <!-- EDIT: after school club card -->
+        <article class="card card--flat">
+          <h3>After school club</h3>
+          <p>A debating club that runs after school, led by our debating teachers.</p>
+          <ul class="chips">
+            <li class="ph">[HOW OFTEN]</li>
+            <li class="ph">[HOW LONG]</li>
+            <li class="ph">[GROUP SIZE]</li>
+          </ul>
+          <a class="card__link" href="schools.html#after-school-club">About the after school club</a>
+        </article>
 
-          <!-- EDIT: after school club card. Text kept from the old version; to be rewritten. -->
-          <article class="card">
-            <h3>After school club</h3>
-            <p>A debating club that runs after school, led by our debating teachers.</p>
-            <ul class="chips">
-              <li class="ph">[HOW OFTEN]</li>
-              <li class="ph">[HOW LONG]</li>
-              <li class="ph">[GROUP SIZE]</li>
-            </ul>
-            <a class="card__link" href="schools.html#after-school-club">About the after school club</a>
-          </article>
-
-        </div>
       </div>
+
+      <!-- EDIT: line under the course cards -->
+      <p class="courses-note">Want something different? Every course can be shaped around your students: length, number of sessions, year group, experience level, competition preparation and dates. Tell us what you need and we'll build it with you.</p>
     </div>
   </section>
 
 
   <!-- ===== REVIEW (one slot) ===== -->
-  <section class="section on-ink" id="review">
-    <div class="wrap stack" style="gap:1.75rem">
-      <p class="kicker">What teachers say</p>
-
+  <section class="section on-white section--ruled" id="review">
+    <div class="wrap stack">
       <!-- EDIT: replace both placeholders with a real review. Never publish an invented one. -->
-      <figure class="quote">
+      <figure class="quote--bar">
         <blockquote>
           <p><span class="ph">[REVIEW FROM TEACHER]</span></p>
         </blockquote>
         <figcaption><span class="ph">[TEACHER NAME], [ROLE], [SCHOOL NAME]</span></figcaption>
       </figure>
 
-      <p><a class="text-link" href="reviews.html">Read more from teachers, parents and students</a></p>
+      <p class="review-link"><a class="text-link" href="schools.html#reviews">Read more from teachers, parents and students</a></p>
     </div>
   </section>
 
@@ -254,19 +230,18 @@
 
 
   <!-- ===== SPONSOR LOGO STRIP ===== -->
-  <section class="section section--tight" id="supporters">
-    <div class="wrap stack" style="gap:1.5rem">
-      <p class="kicker">Our sponsors</p>
+  <section class="sponsor-row" id="supporters">
+    <div class="wrap">
+      <p class="kicker">Free for schools thanks to</p>
 
       <!-- LOGOS: to add a real logo, replace everything inside one <li class="logo-slot"> with
            <img src="images/sponsors/name.svg" alt="Company name">
            Delete any slots you don't need. -->
       <ul class="logo-strip">
-        <li class="logo-slot"><span>[SPONSOR LOGO]</span><small>320 × 160</small></li>
-        <li class="logo-slot"><span>[SPONSOR LOGO]</span><small>320 × 160</small></li>
-        <li class="logo-slot"><span>[SPONSOR LOGO]</span><small>320 × 160</small></li>
-        <li class="logo-slot"><span>[SPONSOR LOGO]</span><small>320 × 160</small></li>
-        <li class="logo-slot"><span>[SPONSOR LOGO]</span><small>320 × 160</small></li>
+        <li class="logo-slot"><span>[SPONSOR LOGO]</span></li>
+        <li class="logo-slot"><span>[SPONSOR LOGO]</span></li>
+        <li class="logo-slot"><span>[SPONSOR LOGO]</span></li>
+        <li class="logo-slot"><span>[SPONSOR LOGO]</span></li>
       </ul>
     </div>
   </section>
@@ -308,13 +283,12 @@
       <nav aria-label="Footer">
         <h2>Explore</h2>
         <ul>
-          <li><a href="about.html">Who we are</a></li>
-          <li><a href="schools.html">For schools</a></li>
+          <li><a href="about.html">Who are we</a></li>
+          <li><a href="schools.html">Our courses</a></li>
+          <li><a href="safeguarding.html">Safeguarding</a></li>
           <li><a href="sponsor.html">Sponsor us</a></li>
-          <li><a href="reviews.html">Schools &amp; reviews</a></li>
           <li><a href="next-steps.html">Next steps</a></li>
           <li><a href="blog/index.html">Blog</a></li>
-          <li><a href="safeguarding.html">Safeguarding</a></li>
         </ul>
       </nav>
 
